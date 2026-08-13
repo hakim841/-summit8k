@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import MountainCard from "@/components/MountainCard";
+import SummitChat from "@/components/SummitChat";
 import { peaks } from "@/data/peaks";
 
 export default function Home() {
@@ -55,7 +56,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Scroll indicator */}
+        {/* SCROLL INDICATOR */}
         <div className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 text-center">
           <p className="text-[10px] uppercase tracking-[0.3em] text-white/40">
             Scroll to explore
@@ -88,7 +89,7 @@ export default function Home() {
             </p>
           </div>
 
-          {/* CARDS */}
+          {/* MOUNTAIN CARDS */}
           <div className="mt-16 grid gap-6 md:grid-cols-2">
             {peaks.map((peak, index) => (
               <MountainCard
@@ -117,6 +118,8 @@ export default function Home() {
 
           <p className="mt-8 max-w-2xl text-lg leading-8 text-white/50">
             A visual guide to the fourteen eight-thousanders of the world.
+            Explore their geography, history, first ascents and climbing
+            character.
           </p>
         </div>
       </section>
@@ -129,6 +132,9 @@ export default function Home() {
           <p>Built for the world above 8000m.</p>
         </div>
       </footer>
+
+      {/* SUMMIT */}
+      <SummitChat />
     </main>
   );
 }

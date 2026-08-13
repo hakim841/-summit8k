@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="#050505"/>
+  <path
+    d="M72 382L190 170L256 278L320 150L440 382H72Z"
+    fill="white"
+  />
+  <path
+    d="M177 382L256 250L337 382H177Z"
+    fill="#050505"
+  />
+  <text
+    x="256"
+    y="445"
+    text-anchor="middle"
+    fill="white"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="42"
+    font-weight="700"
+    letter-spacing="8"
+  >8K</text>
+</svg>
